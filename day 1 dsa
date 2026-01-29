@@ -1,0 +1,33 @@
+ Build Array from Permutation
+
+class Solution {
+public:
+    vector<int> buildArray(vector<int>& nums) {
+     int n= nums.size();
+     vector<int> ans(n);
+     
+
+     for(int i=0;i<n;i++){
+        ans[i]=nums[nums[i]];
+     }
+
+     return ans;
+        }
+    };
+
+Running Sum of 1d Array
+
+class Solution {
+public:
+    vector<int> runningSum(vector<int>& nums) {
+        int n = nums.size();
+        vector<int> farr(n); 
+        farr[0]=nums[0]; 
+
+        for(int i=1;i<n;i++){
+            farr[i]=nums[i]+farr[i-1];
+        }
+     return farr;
+        
+    }
+};
